@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sena", "Sena.csproj", "{1E8E46F2-AC71-495F-BB1B-BF9751CEB17A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sena.DAL", "..\Sena.DAL\Sena.DAL.csproj", "{571B5DFA-A27D-4C76-B570-D5D48A03F28D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E8E46F2-AC71-495F-BB1B-BF9751CEB17A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E8E46F2-AC71-495F-BB1B-BF9751CEB17A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E8E46F2-AC71-495F-BB1B-BF9751CEB17A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E8E46F2-AC71-495F-BB1B-BF9751CEB17A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{571B5DFA-A27D-4C76-B570-D5D48A03F28D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{571B5DFA-A27D-4C76-B570-D5D48A03F28D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{571B5DFA-A27D-4C76-B570-D5D48A03F28D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{571B5DFA-A27D-4C76-B570-D5D48A03F28D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {89CD8A3A-C0CD-41BD-8877-BD82CE11807E}
+	EndGlobalSection
+EndGlobal

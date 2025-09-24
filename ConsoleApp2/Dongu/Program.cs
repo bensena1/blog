@@ -1,0 +1,14 @@
+﻿
+using System;
+class Dongu
+{
+
+    static void Main()
+    {
+        string[] cars = { "Volvo", "BMW", "Ford", "Mazda" };
+        foreach (string i in cars)
+        {
+            Console.WriteLine("Marka : ",i);
+        }
+    }
+}

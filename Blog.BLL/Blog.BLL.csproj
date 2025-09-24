@@ -1,0 +1,20 @@
+﻿<!-- Blog.BLL.csproj - GÜNCELLE -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Blog.DAL\Blog.DAL.csproj" />
+		<ProjectReference Include="..\Blog.Entity\Blog.Entity.csproj" />
+		<ProjectReference Include="..\Blogg.DTO\Blog.DTO.csproj" />
+	</ItemGroup>
+
+</Project>

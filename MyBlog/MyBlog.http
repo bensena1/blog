@@ -1,6 +1,0 @@
-@MyBlog_HostAddress = http://localhost:5152
-
-GET {{MyBlog_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

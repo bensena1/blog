@@ -1,6 +1,0 @@
-@Sena_HostAddress = http://localhost:5029
-
-GET {{Sena_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
